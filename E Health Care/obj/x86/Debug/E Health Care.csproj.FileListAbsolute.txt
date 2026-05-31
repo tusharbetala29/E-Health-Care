@@ -1,0 +1,22 @@
+C:\Users\ASUS\documents\visual studio 2010\Projects\E Health Care\bin\Debug\E Health Care.exe.config
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\bin\Debug\Loginpage.sdf
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\bin\Debug\E Health Care.exe
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\bin\Debug\E Health Care.pdb
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\bin\Debug\Guna.UI.dll
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E Health Care.csprojResolveAssemblyReference.cache
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Bill.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Diagnosis.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.HomePage.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Login.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Patient.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Properties.Resources.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Test.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.testname_details.resources
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E Health Care.csproj.GenerateResource.Cache
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E Health Care.exe
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E Health Care.pdb
+C:\Users\ASUS\Documents\Visual Studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Report.resources
+C:\Users\ASUS\documents\visual studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Doctor_details.resources
+C:\Users\ASUS\documents\visual studio 2010\Projects\E Health Care\obj\x86\Debug\RdlCompile.cache
+C:\Users\ASUS\documents\visual studio 2010\Projects\E Health Care\obj\x86\Debug\RdlCompile.compiled
+C:\Users\ASUS\documents\visual studio 2010\Projects\E Health Care\obj\x86\Debug\E_Health_Care.Prescription1.resources
